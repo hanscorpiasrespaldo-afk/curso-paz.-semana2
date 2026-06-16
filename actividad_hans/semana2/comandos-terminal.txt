@@ -1,0 +1,7 @@
+1. mkdir semana2
+2.sudo nano comandos-terminal.txt
+3.sudo nano preguntas-semana2.txt
+3.sudo nano  reflexion-semana2.txts
+4.git init 
+4.git add, git commit, git branch -M main
+5.git puuh origin main  

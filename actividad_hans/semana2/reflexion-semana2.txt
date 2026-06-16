@@ -1,0 +1,4 @@
+la importancia de saber usar la terminal va mas allá de saber acomodar capetas, para MI
+la gran importancia es saber como funciona un sistema real sin GUI, por que todo va por terminal,
+para poder ser un programa o app, ademas  en el entorno del desarrolo los vps, git, y los despligues continuos 
+se debe conocer comando de terminal y no temerles a estas
